@@ -1,0 +1,25 @@
+.App {
+  font-family: Arial, sans-serif;
+}
+.chat-container {
+  height: 400px;
+  overflow-y: scroll;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.message {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  margin-right: 20%;
+}
+.current-user {
+  background-color: #dcf8c6; /* Greenish for current user */
+  text-align: right;
+  margin-left: 20%;
+  margin-right: 0;
+}
+.chatbot {
+  background-color: #ffebee; /* Reddish for chatbot */
+}
